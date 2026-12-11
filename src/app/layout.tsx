@@ -20,9 +20,9 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className='scroll-smooth'>
-      <body className={poppins.className}>
+      <body className={`${poppins.className} flex min-h-screen flex-col`}>
         <Header />
-        {children}
+        <div className="flex-1">{children}</div>
         <Footer />
         <Cookies />
 
