@@ -1,13 +1,12 @@
 import { BASE_URL } from "@/constants/baseUrl";
-import { FiDownload } from "react-icons/fi";
-
-const PDF_URL = "/assets/docs/ebook-baterias-real-46-anos.pdf";
+import { FiMail } from "react-icons/fi";
+import { SolicitarEbook } from "./SolicitarEbook";
 
 export async function generateMetadata() {
   return {
     title: "Baterias Real - E-book",
     description:
-      "Baixe gratuitamente o e-book com a história da Baterias Real: 46 anos, de uma oficina em Realeza (PR) a uma indústria presente em 19 estados.",
+      "Solicite o e-book com a história da Baterias Real: 46 anos, de uma oficina em Realeza (PR) a uma indústria presente em 19 estados.",
     alternates: {
       canonical: `${BASE_URL}/ebook`,
     },
@@ -29,7 +28,7 @@ export default function Ebook() {
           {/* Texto */}
           <div className="w-full lg:w-1/2 flex flex-col gap-6">
             <span className="text-sm font-bold tracking-[0.25em] text-[#DF0209] uppercase">
-              E-book gratuito
+              E-book
             </span>
             <h1 className="font-bold text-4xl lg:text-5xl leading-tight">
               Para longas jornadas,{" "}
@@ -50,25 +49,20 @@ export default function Ebook() {
             </ul>
 
             <div className="flex flex-col sm:flex-row sm:items-center gap-4 pt-2">
-              <a
-                href={PDF_URL}
-                download
+              <SolicitarEbook
                 className="inline-flex items-center justify-center gap-2 bg-[#DF0209] text-white px-8 py-4 rounded-lg font-semibold hover:bg-red-700 transition"
               >
-                Baixar e-book
-                <FiDownload size={20} />
-              </a>
-              <span className="text-sm text-gray-500">PDF · 41 páginas · 1,3 MB</span>
+                Solicitar e-book
+                <FiMail size={20} />
+              </SolicitarEbook>
+              <span className="text-sm text-gray-500">41 páginas</span>
             </div>
           </div>
 
           {/* Capa */}
           <div className="w-full lg:w-1/2 flex justify-center">
-            <a
-              href={PDF_URL}
-              download
-              aria-label="Baixar e-book"
-              className="group relative w-64 lg:w-80 aspect-[170/240] bg-[#15181D] rounded-r-xl rounded-l-sm shadow-2xl overflow-hidden transition-transform duration-300 hover:-translate-y-2 hover:rotate-[-1deg]"
+            <SolicitarEbook
+              className="text-left group relative w-64 lg:w-80 aspect-[170/240] bg-[#15181D] rounded-r-xl rounded-l-sm shadow-2xl overflow-hidden transition-transform duration-300 hover:-translate-y-2 hover:rotate-[-1deg]"
             >
               <div className="h-3 bg-[#DF0209]" />
               <div className="absolute left-0 top-0 bottom-0 w-2 bg-black/30" />
@@ -88,7 +82,7 @@ export default function Ebook() {
                   </div>
                 </div>
               </div>
-            </a>
+            </SolicitarEbook>
           </div>
         </div>
       </div>
