@@ -15,7 +15,7 @@ export function Footer() {
               height={250}
             />
             <h2 className="text-white">
-              © Baterias Real LTDA - 2024 Todos os Direitos Reservados
+              © Baterias Real LTDA - {new Date().getFullYear()} Todos os Direitos Reservados
             </h2>
           </div>
           <div className="flex flex-row md:flex-col gap-3">

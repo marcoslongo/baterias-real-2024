@@ -1,4 +1,5 @@
 'use client'
+import { anosDeHistoria } from "@/lib/anosDeHistoria";
 import { useState, useEffect, useCallback } from 'react';
 import Link from 'next/link';
 import { BsLightningFill } from 'react-icons/bs';
@@ -53,7 +54,7 @@ export function TextFade() {
 
         <div className='w-full px-3 md:w-[50%] text-center'>
           <p className='text-white'>
-            Com 45 anos de história, a Baterias Real fornece baterias de alta qualidade para todos os desafios. Nossas soluções atendem desde veículos leves até grandes maquinários, com tecnologia avançada e desempenho superior.
+            Com {anosDeHistoria()} anos de história, a Baterias Real fornece baterias de alta qualidade para todos os desafios. Nossas soluções atendem desde veículos leves até grandes maquinários, com tecnologia avançada e desempenho superior.
           </p>
         </div>
         <div className="flex justify-center md:justify-start">
